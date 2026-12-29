@@ -24,4 +24,4 @@
 
 手机/桌面：首页、64 条指令搜索、38 章全文页、来源跳转、案例、微信复制和官网入口；避免引用缺乏许可的第三方逆向成果。
 
-独立编辑：**AI 酋长 Andy** · 微信 **AIPMAndy** · https://metaver.vip/
+独立编辑：**AI酋长Andy** · 微信 **AIPMAndy** · https://metaver.vip/

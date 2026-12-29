@@ -41,4 +41,4 @@
 - 浏览器/进程/设备行为观察可能执行程序或读到私人信息，必须单独审批且隔离。
 - 静态证据只是初步调查，不能推断完整功能或安全性。
 
-作者 AI 酋长 Andy · 微信 AIPMAndy · https://metaver.vip/
+作者 AI酋长Andy · 微信 AIPMAndy · https://metaver.vip/

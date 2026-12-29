@@ -8,6 +8,11 @@ from urllib.parse import urlsplit, urlunsplit, quote
 import json, re, html, os, datetime
 import mistune
 from bs4 import BeautifulSoup
+
+def demote_body_h1(body):
+    body = re.sub(r"<h1(?=[\s>])", "<h2", body)
+    return body.replace("</h1>", "</h2>")
+
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'pages'
 D=json.loads((ROOT/'data/content.json').read_text())
@@ -76,7 +81,7 @@ def build():
 <a class="skip" href="#content">跳到正文</a>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="{prefix}index.html#chapters"><span class="brand-icon">R<span>✦</span></span><span>REA <strong>FIELD GUIDE</strong><small>完整中文阅读版 · V5</small></span></a><nav class="desktopnav"><a href="{prefix}index.html">网站首页</a><a href="{prefix}index.html#prompts">64 条指令</a><a href="{prefix}index.html#coverage">官方能力</a><a href="{prefix}pages/docs/SAFETY.html">安全</a></nav><div class="navcontact"><button type="button" data-wechat>微信 AIPMAndy</button><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">作者官网 ↗</a></div></div></header>
 <div class="reading-banner"><div class="wrap"><span>REA FIELD NOTES / READABLE EDITION</span><h1>{html.escape(title)}</h1><p>完整内容可读 · 保留上游来源 · 明确标记未实测能力</p></div></div>
-<div class="wrap reading-grid"><aside class="reader-sidebar"><strong>38 章完整目录</strong><nav aria-label="章节目录">{side}</nav></aside><main id="content" class="reading-main"><div class="reading-top"><a href="{prefix}index.html#chapters">← 返回目录</a><a href="https://github.com/AIPMAndy/rea-guide-cn/blob/main/{quote(key)}" target="_blank" rel="noopener noreferrer">查看 Markdown 原文 ↗</a></div><div class="prose">{body}</div>{prev_next}<div class="reading-cta"><div><strong>AI 酋长 Andy</strong><p>免费开源教程，可持续提交实测与反证。微信：AIPMAndy</p></div><div><button type="button" data-wechat>复制微信号</button><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">我的官网 ↗</a></div></div></main></div>
+<div class="wrap reading-grid"><aside class="reader-sidebar"><strong>38 章完整目录</strong><nav aria-label="章节目录">{side}</nav></aside><main id="content" class="reading-main"><div class="reading-top"><a href="{prefix}index.html#chapters">← 返回目录</a><a href="https://github.com/AIPMAndy/rea-guide-cn/blob/main/{quote(key)}" target="_blank" rel="noopener noreferrer">查看 Markdown 原文 ↗</a></div><div class="prose">{demote_body_h1(body)}</div>{prev_next}<div class="reading-cta"><div><strong>AI酋长Andy</strong><p>免费开源教程，可持续提交实测与反证。微信：AIPMAndy</p></div><div><button type="button" data-wechat>复制微信号</button><a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer">公司官网 ↗</a><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">个人官网 ↗</a></div></div></main></div>
 <div class="mobile-cta"><button type="button" data-wechat>微信 AIPMAndy · 复制</button><a href="https://metaver.vip/">作者官网 ↗</a></div><div class="toast" id="toast" role="status" aria-live="polite"></div><script src="{prefix}assets/contact.js" defer></script></body></html>'''
         # Existing source links in Markdown assume root-relative positions; BeautifulSoup above rewrites .md links.
         page=page.replace(f'href="{prefix}pages/docs/SAFETY.html"',f'href="{os.path.relpath(OUT/"docs/SAFETY.html",out.parent).replace(os.sep,"/" )}"')

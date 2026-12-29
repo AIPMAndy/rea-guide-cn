@@ -1,6 +1,6 @@
 # REA 证据等级与可复现口径（2026-10-21）
 
-该手册由 AI 酋长 Andy 独立编辑，非 REA 官方。
+该手册由 AI酋长Andy 独立编辑，非 REA 官方。
 
 | 类型 | 符号 | 能证明什么 | 不能证明什么 |
 |---|---|---|---|
@@ -21,4 +21,4 @@
 
 官方声明的功能请核对是否包含在本机安装的包内，[上游 README](https://github.com/morluto/rea#what-you-can-analyze) 提醒部分能力可能晚于最新 npm 版本发布。
 
-作者 AI 酋长 Andy · 微信 AIPMAndy · https://metaver.vip/
+作者 AI酋长Andy · 微信 AIPMAndy · https://metaver.vip/

@@ -25,4 +25,4 @@
 - 浏览器实际打开首页、章节链接、案例入口、搜索、移动端布局、微信复制。
 - 完成之前不能说网站已经上线。
 
-作者 AI 酋长 Andy · 微信 AIPMAndy · https://metaver.vip/
+作者 AI酋长Andy · 微信 AIPMAndy · https://metaver.vip/

@@ -19,4 +19,4 @@
 - [ ] 实测/推断严格区分。
 - [ ] 无密码、令牌或未经允许的第三方代码流出。
 
-原创教程，非官方。AI 酋长 Andy · 微信 AIPMAndy · https://metaver.vip/
+原创教程，非官方。AI酋长Andy · 微信 AIPMAndy · https://metaver.vip/

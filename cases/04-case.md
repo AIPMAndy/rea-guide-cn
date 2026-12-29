@@ -21,4 +21,4 @@
 - [ ] 每个结论都能指向原始证据。
 - [ ] 不复用未授权的目标源码、素材、商标或凭证。
 
-独立中文教程｜作者 AI 酋长 Andy｜微信 AIPMAndy｜https://metaver.vip/
+独立中文教程｜作者 AI酋长Andy｜微信 AIPMAndy｜https://metaver.vip/

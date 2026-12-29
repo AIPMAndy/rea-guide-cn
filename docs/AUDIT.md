@@ -33,4 +33,4 @@
 3. 以授权且脱敏的真实样例获取复现实录；任何新增结论附时间/版本/反证。
 4. 每月复核官方变化，按 O/T-REA 严格升降级。
 
-作者 AI 酋长 Andy · 微信 AIPMAndy · https://metaver.vip/
+作者 AI酋长Andy · 微信 AIPMAndy · https://metaver.vip/

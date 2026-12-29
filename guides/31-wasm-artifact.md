@@ -71,4 +71,4 @@
 [REA 官方仓库](https://github.com/morluto/rea) · [官方 CLI / Evidence](https://github.com/morluto/rea/blob/main/docs/cli.md) · [实验模板](../templates/experiment.md) · [真实实验协议](../docs/BENCHMARK.md)
 
 ---
-非 REA 官方中文教程。作者 **AI 酋长 Andy** · 微信 **AIPMAndy** · 官网 https://metaver.vip/ · [咨询服务](https://metaver.vip/services)
+非 REA 官方中文教程。作者 **AI酋长Andy** · 微信 **AIPMAndy** · 官网 https://metaver.vip/ · [咨询服务](https://metaver.vip/services)

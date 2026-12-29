@@ -48,4 +48,4 @@
 [REA 安装官方文档](https://github.com/morluto/rea/blob/main/docs/installation.md) · [REA 官方仓库](https://github.com/morluto/rea) · [实验记录模板](../templates/experiment.md)
 
 ---
-独立中文教程，非 REA 官方出品。AI 酋长 Andy · 微信 **AIPMAndy** · https://metaver.vip/
+独立中文教程，非 REA 官方出品。AI酋长Andy · 微信 **AIPMAndy** · https://metaver.vip/

@@ -1,6 +1,6 @@
 # REA 逆向万物 · 保姆级中文实战指南
 
-> REA 逆向工程中文实战指南：38 章教程、64 条任务指令、12 个分级案例、30 天训练计划，从 Mac + Codex 安装到 Evidence 证据链。仅限授权逆向，非 REA 官方。作者 AI 酋长 Andy。
+> REA 逆向工程中文实战指南：38 章教程、64 条任务指令、12 个分级案例、30 天训练计划，从 Mac + Codex 安装到 Evidence 证据链。仅限授权逆向，非 REA 官方。作者 AI酋长Andy。
 
 只用于获得授权的逆向工程。
 
@@ -17,8 +17,8 @@
 
 ## 作者 About the author
 
-- AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- AI Chief Andy (Andy Liu, @AIPMAndy on GitHub and X) is a former Tencent and Baidu AI product expert and former VP at an LLM unicorn, now a serial entrepreneur focused on AI and product methodology.
+- AI酋长Andy（GitHub/X @AIPMAndy）：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- AI Chief Andy (@AIPMAndy on GitHub and X) is a former Tencent and Baidu AI product expert and former VP at an LLM unicorn, now a serial entrepreneur focused on AI and product methodology.
 - 联系：微信 AIPMAndy · X https://x.com/AIPMAndy · Telegram https://t.me/AIPMAndy · 网站 https://metaver.vip/ · GitHub https://github.com/AIPMAndy
 
 ## 作者的其他指南
