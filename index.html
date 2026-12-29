@@ -5,9 +5,9 @@
 <meta name="theme-color" content="#f2efff"><meta name="description" content="REA Reverse Engineer Anything 保姆级中文教程，Mac+Codex 从零安装，38 章、64 条指令、12 个实验案例、安全合规、证据链、30 天学习路线。AI酋长Andy 开源。">
 <link rel="canonical" href="https://aipmandy.github.io/rea-guide-cn/"><meta name="twitter:card" content="summary_large_image"><meta name="author" content="AI酋长Andy"><meta property="og:title" content="REA 逆向万物·保姆级攻略｜AI酋长Andy"><meta property="og:type" content="website"><meta property="og:description" content="一个开发者也能用的 AI 逆向工程实战手册，38 章教程，64 条指令，12 案例。"><meta property="og:url" content="https://aipmandy.github.io/rea-guide-cn/"><meta property="og:image" content="https://aipmandy.github.io/rea-guide-cn/og.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/apple.css"><title>REA 逆向万物·保姆级攻略｜AI酋长Andy</title>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"REA 逆向万物保姆级中文实战指南 V5","inLanguage":"zh-CN","author":{"@type":"Person","name":"AI酋长Andy","url":"https://metaver.vip/"},"dateModified":"2026-10-29","isAccessibleForFree":true,"url":"https://aipmandy.github.io/rea-guide-cn/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"REA 逆向万物保姆级中文实战指南 V5","inLanguage":"zh-CN","author":{"@type":"Person","name":"AI酋长Andy","url":"https://metaver.vip/"},"dateModified":"2026-12-29","isAccessibleForFree":true,"url":"https://aipmandy.github.io/rea-guide-cn/"}</script>
 <link rel="alternate" type="text/plain" href="https://aipmandy.github.io/rea-guide-cn/llms.txt" title="llms.txt">
-<meta property="og:image:alt" content="REA 实验手册 · REA Lab"><meta name="twitter:image:alt" content="REA 实验手册 · REA Lab"><link rel="stylesheet" href="assets/field.css"><script defer src="assets/field.js"></script></head>
+<meta property="og:image:alt" content="REA 实验手册 · REA Lab"><meta name="twitter:image:alt" content="REA 实验手册 · REA Lab"><link rel="stylesheet" href="assets/field.css"><script defer fetchpriority="high" blocking="render" src="assets/field.js"></script><link rel="help" href="for-agents.html" title="只读示例与来源"><link rel="stylesheet" href="example-note.css"></head>
 <body>
 <a class="skip" href="#main">跳转到内容</a>
 <header id="deskbar"><div class="bar-line"><a class="wordmark" href="index.html"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H3v18h6m6 0h6V3h-6M6 12h12m-4-4 4 4-4 4"/></svg><span data-en="REA Lab">REA 实验手册</span></a>
@@ -16,8 +16,8 @@
 <button class="drawer toggle" aria-controls="route-menu" aria-expanded="false" aria-label="菜单" type="button"><svg width="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 6h18M1 14h18"/></svg></button></div></div></header>
 <main id="main">
 <section class="front proof" id="top"><div class="sample">
-<div class="lesson-intro"><div class="code">REA / REVERSE ENGINEER ANYTHING</div>
-<h1><span data-en="Spend ¥100.">满 100 元，</span><br><span data-en="Always 10% off?">一定打折吗？</span></h1>
+<div class="lesson-intro"><div class="code"><a class="practice-jump" href="#rehearsal"><span data-en="REA · Boundary test">REA · 边界测试</span> <span aria-hidden="true">↓</span></a></div>
+<h1 id="exercise-start" tabindex="-1"><span data-en="Spend ¥100.">满 100 元，</span><br><span data-en="Always 10% off?">一定打折吗？</span></h1>
 <p data-en="Trace one discount rule in the included sample. Predict a total, then change the subtotal and membership to test your guess.">用自带的小程序读懂一条折扣规则。先猜结果，再改订单金额和会员身份，看哪条假设站得住。</p>
 <div class="links"><a class="go" href="#start"><span data-en="Start the guide">从头学习 REA</span><span aria-hidden="true"> ↗</span></a><a class="" href="#chapters"><span data-en="Browse lessons">教程目录</span><span aria-hidden="true"> ↗</span></a></div>
 <div class="fine"><span data-en="Use only software you own or have permission to study. Lessons in Chinese.">仅研究自有或获授权的软件。</span></div></div>
@@ -30,6 +30,77 @@
 <div class="totals"><div><span data-en="Total">应付</span><b id="total">¥90.00</b></div><div><span data-en="Saved">节省</span><b id="discount">¥10.00</b></div></div>
 <div class="receipt-foot"><a class="" href="examples/mini-app/src/math.js"><span data-en="View source">看源码</span><span aria-hidden="true"> ↗</span></a><button type="button" class="pass" data-pass><svg viewBox="0 0 24 24" width="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14l6-6M14 13l3-3a4 4 0 1 0-6-6L8 7M10 11l-3 3a4 4 0 1 0 6 6l3-3"/></svg><span data-en="Share test">分享测试</span></button></div>
 </div></div></section>
+<section id="rehearsal" class="rehearse rule" aria-labelledby="case-question" tabindex="-1">
+  <div class="review-grid">
+    <div class="case-heading">
+      <div class="review-label"><i aria-hidden="true"></i><span data-en="TEST 01 / ONE VARIABLE">TEST 01 / 单变量验证</span></div>
+      <div id="case-context"></div>
+      <p id="case-received" hidden><span data-en="You opened a shared exercise. The setup is the same. The answer is yours.">你打开了别人分享的练习。题目相同，答案由你选择。</span></p>
+      <p id="case-invalid" role="status" hidden><span data-en="Some settings are missing or expired. Check the example above and choose again.">部分设置缺失或已失效。请核对上方示例，再重新选择。</span></p>
+      <h2 id="case-question"><span data-en="REA discount test">REA 折扣规则验证</span></h2>
+      <a class="adjust" href="#exercise-start"><span data-en="Edit the example">返回调整示例</span> ↑</a>
+    </div>
+    <div class="case-body">
+      <noscript>练习需要浏览器启用 JavaScript。下方指南仍可阅读。<br>Enable JavaScript for practice or keep reading the guide below.</noscript>
+      <div id="case-choices" hidden role="group" aria-labelledby="case-question">
+        <button type="button" data-answer="0" aria-pressed="false"><b aria-hidden="true">A</b><span></span></button>
+        <button type="button" data-answer="1" aria-pressed="false"><b aria-hidden="true">B</b><span></span></button>
+      </div>
+      <p id="case-cue" hidden><span data-en="Pick an answer for an explanation and a free debrief.">选一项查看理由，免费保存复盘。</span></p>
+      <div id="case-outcome" hidden>
+        <div id="review-detail" tabindex="-1">
+          <strong id="case-mark"></strong>
+          <p id="case-why"></p>
+          <p><b><span data-en="Try this">接下来</span></b> <span id="case-next"></span></p>
+        </div>
+        <div class="result-tools">
+          <button type="button" id="save-review"><span data-en="Download notes">下载复盘 TXT</span></button>
+          <button type="button" id="send-review"><span data-en="Copy exercise link">复制练习链接</span></button>
+        </div>
+        <p id="share-safe"><span data-en="Only the example settings travel with the link. Your answer and notes stay private.">链接仅含示例设置，不含你的答案或咨询内容。</span></p>
+        <p id="case-status" role="status"></p>
+        <div class="coaching-line">
+          <p><span data-en="Want to turn this exercise into an interview story?">想把这次练习讲成自己的面试案例？</span></p>
+          <button type="button" id="open-brief"><span data-en="Prepare a coaching brief">准备求职咨询提纲</span> →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<aside id="worked-example" aria-labelledby="worked-question">
+<div><p class="note-topic"><span data-en="Bundled practice · Rule verification">自带练习 · 规则验证</span></p>
+<h2 id="worked-question"><span data-en="What changes at the membership threshold in the bundled example?">自带订单样例里，会员满 100 元和差 1 分有什么区别？</span></h2>
+<p class="note-answer"><span data-en="In the fictional sample, members pay 99.99 on a 99.99 subtotal. At 100, members receive 10 off and pay 90. Non-members still pay 100.">只看自带的虚构样例。会员小计 99.99 元时没有折扣，达到 100 元时减 10 元，实付 90 元。非会员即使达到 100 元，仍付 100 元。</span></p>
+<div class="note-links"><a href="for-agents.html"><span data-en="Review steps and sources">查看步骤与来源</span> ↗</a><a href="task.json"><span data-en="Read-only JSON sample">只读示例 JSON</span></a><a href="llms.txt"><span data-en="AI reading guide">AI 阅读导引</span></a></div></div>
+</aside>
+<dialog id="coaching" class="rule" aria-labelledby="brief-title" aria-describedby="brief-intro">
+  <div class="sheet-body">
+    <div class="sheet-top"><span>ANDY / <span data-en="CAREER COACHING">求职咨询</span></span><button type="button" id="close-brief"><span data-en="Close">关闭</span> ×</button></div>
+    <h2 id="brief-title"><span data-en="What would you like to ask?">先整理你想问的问题</span></h2>
+    <p id="brief-intro"><span data-en="Optional paid coaching covers project storytelling and mock interviews. Confirm scope, fees and timing separately. Practice and downloads stay free.">可付费请导师帮你梳理项目经历或准备模拟面试。服务范围、费用与时间需另行确认。练习和下载一直免费。</span></p>
+    <div class="brief-topic"><span data-en="Presenting a reproducible test in a technical interview">把一个可复现的测试整理成技术面试案例</span></div>
+    <form id="brief-form" novalidate>
+      <label for="brief-goal"><span data-en="What would you like to improve?">你想改进什么？</span></label>
+      <select id="brief-goal"><option value="resume" data-en="A project on my résumé">简历中的项目经历</option><option value="practice" data-en="Mock interview and feedback">模拟面试与反馈</option></select>
+      <label for="brief-question"><span data-en="Target role and one question">目标岗位和一个具体问题</span></label>
+      <p id="brief-hint"><span data-en="Use 6–180 characters. Omit names, phone numbers, IDs and confidential information.">6 至 180 个字符。请勿填姓名、电话、证件号或公司机密。</span></p>
+      <textarea id="brief-question" rows="3" required maxlength="180" aria-describedby="brief-hint brief-error" autocomplete="off"></textarea>
+      <p id="brief-error" role="alert"></p>
+      <button class="brief-go" type="submit"><span data-en="Preview brief">预览提纲</span></button>
+    </form>
+    <div id="brief-output" hidden>
+      <label for="brief-preview"><span data-en="Coaching brief · Not sent">咨询提纲 · 尚未发送</span></label>
+      <textarea id="brief-preview" rows="6" readonly></textarea>
+      <button class="brief-go" type="button" id="copy-brief"><span data-en="Copy brief">复制提纲</span></button>
+    </div>
+    <div class="brief-reach"><button type="button" id="brief-contact"><span data-en="Copy WeChat ID">复制微信号</span> <b>AIPMAndy</b></button>
+      <a href="https://metaver.vip/services" target="_blank" rel="noopener noreferrer"><span data-en="See coaching services">查看服务说明</span> ↗</a>
+    </div>
+    <p id="brief-update" role="status"></p>
+    <p class="private-note"><span data-en="Send the brief to Andy yourself if you want a consultation. This page sends nothing and takes no payment. Closing clears the draft.">如需咨询，请自行将提纲发给 Andy。本站不发送、不收款，关闭窗口即清空草稿。</span></p>
+  </div>
+</dialog>
+
 <div class="syllabus"><a href="#chapters"><strong>38</strong><span data-en="lessons">章教程</span></a><a href="#prompts"><strong>64</strong><span data-en="prompts">条指令</span></a><a href="#cases"><strong>12</strong><span data-en="cases">个案例</span></a><a href="pdf/rea-guide-cn-guide.pdf"><span data-en="Read PDF">阅读 PDF</span> ↗</a></div><section class="section intro" id="start"><div class="wrap"><div class="section-head"><div><div class="kicker">01 / QUICK START</div><h2>第一次用 REA，<br><em>先做这五步。</em></h2></div><p>先用自己拥有源码的样例验证安装与分析能力，避免一上来就面对许可、环境与证据混杂的问题。</p></div>
 <div class="steps"><article><b>01</b><h3>核对 Node</h3><p>核对当前发行版：上游源码要求 Node 22.23.4+、24.22.1+ 或 26.12.1+；以安装包为准。</p></article><article><b>02</b><h3>审阅安装</h3><p>使用上游官方 npm 包，先看 setup 的文件变更计划。</p></article><article><b>03</b><h3>接入 Codex</h3><p>选定所需 Agent，审批变更后重启，检查 MCP 工具。</p></article><article><b>04</b><h3>运行自己的样例</h3><p>项目自带折扣计算 Mini App，无账号、无私密程序。</p></article><article><b>05</b><h3>用证据说话</h3><p>比较源码、REA 返回结果与单测，无法核实的内容写未验证。</p></article></div>
 <div class="command-box"><div class="command-head"><span>TERMINAL / MAC · CODEX</span><button type="button" id="copy-install">复制安装命令 ↗</button></div><pre id="install-command">node --version

@@ -1,0 +1,70 @@
+{
+  "id": "toy-order-boundary",
+  "language": "zh-CN",
+  "mode": "read-only",
+  "reviewed": "2026-12-29",
+  "audience": "自带练习 · 规则验证",
+  "question": "自带订单样例里，会员满 100 元和差 1 分有什么区别？",
+  "answer": "只看自带的虚构样例。会员小计 99.99 元时没有折扣，达到 100 元时减 10 元，实付 90 元。非会员即使达到 100 元，仍付 100 元。",
+  "scope": "仅限仓库自带的教学样例。金额按分演算，未接入商户、支付服务或真实订单。其他系统不在本练习范围内。",
+  "procedure": "小计是非负整数分。会员且小计至少 10000 分时，优惠额取小计的 10%，四舍五入到分，再用小计减去优惠额。",
+  "input": {
+    "cases": [
+      {
+        "cents": 9999,
+        "member": true
+      },
+      {
+        "cents": 10000,
+        "member": true
+      },
+      {
+        "cents": 10000,
+        "member": false
+      }
+    ]
+  },
+  "expected_output": {
+    "payable_cents": [
+      9999,
+      9000,
+      10000
+    ]
+  },
+  "invalid_example": {
+    "input": {
+      "cases": [
+        {
+          "cents": -1,
+          "member": true
+        }
+      ]
+    },
+    "error": "invalid_amount",
+    "recovery": "金额缺失、为负或不是整数分时，先核对单位。只接受明确的布尔会员标识。"
+  },
+  "next_step": "对照样例的两条规则，把预期与手算结果逐行记录，再检查结论是否超出了样例范围。",
+  "sources": [
+    {
+      "title": "示例说明",
+      "href": "pages/examples/mini-app/README.html"
+    },
+    {
+      "title": "折扣与舍入规则",
+      "href": "examples/mini-app/src/math.js"
+    },
+    {
+      "title": "样例金额汇总",
+      "href": "examples/mini-app/src/order.js"
+    },
+    {
+      "title": "练习边界",
+      "href": "pages/docs/SAFETY.html"
+    }
+  ],
+  "page": "for-agents.html#answer",
+  "source_format": "for-agents.md",
+  "guide": "index.html",
+  "canonical": "https://aipmandy.github.io/rea-guide-cn/for-agents.html",
+  "notes": "相对链接从本文件所在目录解析。只读取和计算，缺失或冲突时停止推断。示例文件不接受提交。"
+}

@@ -18,7 +18,7 @@ OUT=ROOT/'pages'
 D=json.loads((ROOT/'data/content.json').read_text())
 CHAPTER_PATHS={x['url']:x for x in D['chapters']}
 # Including source documentation and templates avoids links that render as raw Markdown on Pages.
-mds=[p for p in ROOT.rglob('*.md') if not any(x in p.parts for x in ('node_modules','pages','.git','__pycache__'))]
+mds=[p for p in ROOT.rglob('*.md') if p!=ROOT/'for-agents.md' and not any(x in p.parts for x in ('node_modules','pages','.git','__pycache__'))]
 source={p.relative_to(ROOT).as_posix():p for p in mds}
 renderer=mistune.create_markdown(escape=True,plugins=['table','task_lists','strikethrough'])
 nav=D['chapters']
@@ -76,7 +76,11 @@ def build():
             def path_to(n):return os.path.relpath(OUT/(n['url'][:-3]+'.html'),out.parent).replace('\\','/')
             prev_next='<div class="reader-next">'+(f'<a href="{html.escape(path_to(prev))}">← 上一章：{html.escape(prev["title"])}</a>' if prev else '<span>第一章</span>')+(f'<a href="{html.escape(path_to(nxt))}">下一章：{html.escape(nxt["title"])} →</a>' if nxt else '<span>最后一章</span>')+'</div>'
         side=''.join(f'<a {"aria-current=page class=active" if n["url"]==key else ""} href="{html.escape(os.path.relpath(OUT/(n["url"][:-3]+".html"),out.parent).replace(os.sep,"/"))}">{html.escape(n["id"])}　{html.escape(n["title"])}</a>' for n in nav)
-        body=clean(path)
+        body=demote_body_h1(clean(path))
+        if path.name=='README.md' or key.startswith('cases/') or key=='START-HERE.md':
+            first=BeautifulSoup(body,'html.parser').find('h2')
+            if first:
+                title=({'README': '项目概览与阅读路线', 'examples/mini-app/README': 'Mini App 订单样例说明', 'examples/model-metadata/README': '模型元数据教学样例说明', 'START-HERE': '新手七天练习安排'}).get(key[:-3],'案例 '+first.get_text(' ',strip=True))
         page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}｜REA 逆向万物保姆级攻略</title><meta name="description" content="REA 逆向工程开源中文教程，逐步操作、证据链、反证和安全验收。"><link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/site.css"><link rel="stylesheet" href="{prefix}assets/reader.css"></head><body>
 <a class="skip" href="#content">跳到正文</a>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="{prefix}index.html#chapters"><span class="brand-icon">R<span>✦</span></span><span>REA <strong>FIELD GUIDE</strong><small>完整中文阅读版 · V5</small></span></a><nav class="desktopnav"><a href="{prefix}index.html">网站首页</a><a href="{prefix}index.html#prompts">64 条指令</a><a href="{prefix}index.html#coverage">官方能力</a><a href="{prefix}pages/docs/SAFETY.html">安全</a></nav><div class="navcontact"><button type="button" data-wechat>微信 AIPMAndy</button><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">作者官网 ↗</a></div></div></header>

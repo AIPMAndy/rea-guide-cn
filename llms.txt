@@ -4,6 +4,23 @@
 
 只用于获得授权的逆向工程。
 
+## 只读示例 · 自带练习 · 规则验证
+
+- [问题与答案](https://aipmandy.github.io/rea-guide-cn/for-agents.html#answer) 自带订单样例里，会员满 100 元和差 1 分有什么区别？
+- [演算说明与来源](https://aipmandy.github.io/rea-guide-cn/for-agents.md)
+- [输入、预期输出与错误样例](https://aipmandy.github.io/rea-guide-cn/task.json)
+
+只看自带的虚构样例。会员小计 99.99 元时没有折扣，达到 100 元时减 10 元，实付 90 元。非会员即使达到 100 元，仍付 100 元。
+
+仅限仓库自带的教学样例。金额按分演算，未接入商户、支付服务或真实订单。其他系统不在本练习范围内。 示例复核日期为 2026-12-29。按静态文件阅读，无需登录或提交数据。原文缺失时请说明缺口，不要补造结论。
+
+## 复核路径
+
+- [示例说明](https://aipmandy.github.io/rea-guide-cn/pages/examples/mini-app/README.html)
+- [折扣与舍入规则](https://aipmandy.github.io/rea-guide-cn/examples/mini-app/src/math.js)
+- [样例金额汇总](https://aipmandy.github.io/rea-guide-cn/examples/mini-app/src/order.js)
+- [练习边界](https://aipmandy.github.io/rea-guide-cn/pages/docs/SAFETY.html)
+
 ## 主要内容
 
 - [在线指南首页](https://aipmandy.github.io/rea-guide-cn/): 安装五步、38 章课程、证据链、12 个案例、64 条指令、红队清单、30 天路线
