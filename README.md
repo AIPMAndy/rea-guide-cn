@@ -8,24 +8,24 @@
 **180 页 · A5 手机阅读版 · 可点击目录 · 1.09 MB**  
 整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
 
-**作者与服务（广告）**：AI 酋长 Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
+**作者与服务（广告）**：AI酋长Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
 <!-- andy-pdf-edition:end -->
 
 > 从 Mac + Codex 安装到 Evidence 证据链、JavaScript/Electron、Web、Native、Android 等授权逆向工程。**独立中文教程，不属于 REA 官方项目。**
 
-**REA 是什么、怎么用？** REA 是面向 coding agent 的逆向工程编排工具，通过 MCP/CLI 连接静态与动态分析能力。这份由 AI 酋长 Andy 写的免费中文实战指南有 38 章教程、64 条可复制任务指令、12 个分级案例和 30 天训练计划，只用于获得授权的逆向工程。
+**REA 是什么、怎么用？** REA 是面向 coding agent 的逆向工程编排工具，通过 MCP/CLI 连接静态与动态分析能力。这份由 AI酋长Andy 写的免费中文实战指南有 38 章教程、64 条可复制任务指令、12 个分级案例和 30 天训练计划，只用于获得授权的逆向工程。
 
 *A free Chinese guide to REA (reverse engineering for coding agents) by AI Chief Andy (@AIPMAndy): 38 chapters, 64 task prompts, 12 graded cases. For authorized reverse engineering only; not an official REA project.*
 
 
-**作者：AI 酋长 Andy** · 微信 **`AIPMAndy`** · 官网 **https://metaver.vip/** · [AI / 职业服务](https://metaver.vip/services)
+**作者：AI酋长Andy** · 微信 **`AIPMAndy`** · 官网 **https://metaver.vip/** · [AI / 职业服务](https://metaver.vip/services)
 
 ![REA 教程封面](assets/social-preview.svg)
 
 **GitHub（已正式公开）**：[AIPMAndy/rea-guide-cn](https://github.com/AIPMAndy/rea-guide-cn)（完整 V5 · 177 文件 · MIT 源码许可）  
 **网站**：<https://aipmandy.github.io/rea-guide-cn/>；官方 REA 项目：<https://github.com/morluto/rea>。
 
-> **TL;DR｜一句话**：这是 AI 酋长 Andy 写的非官方 REA 中文实战指南。REA 是面向 coding agent 的逆向工程编排工具。适合在获得授权的前提下，用 Codex、Claude Code、Cursor 做逆向分析的开发者，含 38 章教程、64 条任务指令和 12 个分级案例。
+> **TL;DR｜一句话**：这是 AI酋长Andy 写的非官方 REA 中文实战指南。REA 是面向 coding agent 的逆向工程编排工具。适合在获得授权的前提下，用 Codex、Claude Code、Cursor 做逆向分析的开发者，含 38 章教程、64 条任务指令和 12 个分级案例。
 >
 > 作者：AI酋长Andy（Andy Liu；流量 AI 联合创始人、星觉 AI 创始人；[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
@@ -183,12 +183,12 @@ python3 -m http.server 8000
 
 ### 这是 REA 官方教程吗？
 
-不是。这是 AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）写的独立中文教程。REA 官方项目是 [morluto/rea](https://github.com/morluto/rea)。
+不是。这是 AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）写的独立中文教程。REA 官方项目是 [morluto/rea](https://github.com/morluto/rea)。
 
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 
 微信 `AIPMAndy`（备注「REA」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
